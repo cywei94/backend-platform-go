@@ -1,0 +1,8 @@
+.env
+*.log
+.idea/
+.vscode/
+pg_data/
+node_modules/
+dist/
+
